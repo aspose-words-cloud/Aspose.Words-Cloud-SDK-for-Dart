@@ -36,8 +36,8 @@ import '../body_part_data.dart';
 
 /// Compares two documents.
 class CompareDocumentOnlineResponse implements ResponseBase {
-  /// The REST response with a document description.
-  DocumentResponse? model;
+  /// The REST response with a description of the document produced by the comparison.
+  CompareDocumentResponse? model;
 
   /// The document after modification.
   Map<String, ByteData>? document;
@@ -47,7 +47,7 @@ class CompareDocumentOnlineResponse implements ResponseBase {
     final _modelBody = _parts['model'];
     if (_modelBody != null) {
         final _modelJsonData = utf8.decode(_modelBody.content.buffer.asUint8List(_modelBody.content.offsetInBytes, _modelBody.content.lengthInBytes));
-        model = ModelBase.createInstance< DocumentResponse >(jsonDecode(_modelJsonData) as Map<String, dynamic>);
+        model = ModelBase.createInstance< CompareDocumentResponse >(jsonDecode(_modelJsonData) as Map<String, dynamic>);
     }
 
     final _documentFile = _parts['document'];

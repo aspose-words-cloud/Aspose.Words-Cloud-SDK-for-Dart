@@ -92,8 +92,8 @@ class WordsApi {
   }
 
   /// Compares two documents.
-  Future< DocumentResponse > compareDocument(CompareDocumentRequest request) async {
-    return await _apiClient.call(request) as DocumentResponse;
+  Future< CompareDocumentResponse > compareDocument(CompareDocumentRequest request) async {
+    return await _apiClient.call(request) as CompareDocumentResponse;
   }
 
   /// Compares two documents.

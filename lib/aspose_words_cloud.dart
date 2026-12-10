@@ -59,6 +59,7 @@ export 'src/models/comment_update.dart';
 export 'src/models/comments_collection.dart';
 export 'src/models/comments_response.dart';
 export 'src/models/compare_data.dart';
+export 'src/models/compare_document_response.dart';
 export 'src/models/compare_options.dart';
 export 'src/models/compress_options.dart';
 export 'src/models/compress_response.dart';

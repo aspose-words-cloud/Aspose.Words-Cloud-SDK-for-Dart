@@ -62,6 +62,7 @@ abstract class ModelBase {
     'CommentsResponse, _': () => CommentsResponse(),
     'CommentUpdate, _': () => CommentUpdate(),
     'CompareData, _': () => CompareData(),
+    'CompareDocumentResponse, _': () => CompareDocumentResponse(),
     'CompareOptions, _': () => CompareOptions(),
     'CompressOptions, _': () => CompressOptions(),
     'CompressResponse, _': () => CompressResponse(),

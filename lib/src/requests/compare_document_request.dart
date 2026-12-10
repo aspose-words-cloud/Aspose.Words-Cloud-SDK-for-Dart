@@ -152,7 +152,7 @@ class CompareDocumentRequest implements RequestBase {
         return ApiException(400, "Nullable response body is not allowed for this operation type.");
     }
 
-    var _result = DocumentResponse();
+    var _result = CompareDocumentResponse();
     var _jsonData = utf8.decode(_body.buffer.asUint8List(_body.offsetInBytes, _body.lengthInBytes));
     var _json = jsonDecode(_jsonData);
     _result.deserialize(_json as Map<String, dynamic>);
