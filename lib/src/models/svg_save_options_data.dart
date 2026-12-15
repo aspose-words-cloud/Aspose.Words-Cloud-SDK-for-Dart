@@ -301,6 +301,7 @@ class SvgSaveOptionsData extends FixedPageSaveOptionsData {
         case 'UseSvgFonts': textOutputMode = SvgSaveOptionsData_TextOutputModeEnum.useSvgFonts; break;
         case 'UseTargetMachineFonts': textOutputMode = SvgSaveOptionsData_TextOutputModeEnum.useTargetMachineFonts; break;
         case 'UsePlacedGlyphs': textOutputMode = SvgSaveOptionsData_TextOutputModeEnum.usePlacedGlyphs; break;
+        case 'UseWebFonts': textOutputMode = SvgSaveOptionsData_TextOutputModeEnum.useWebFonts; break;
         default: textOutputMode = null; break;
       }
     } else {
@@ -345,6 +346,7 @@ class SvgSaveOptionsData extends FixedPageSaveOptionsData {
         case SvgSaveOptionsData_TextOutputModeEnum.useSvgFonts: _result['TextOutputMode'] = 'UseSvgFonts'; break;
         case SvgSaveOptionsData_TextOutputModeEnum.useTargetMachineFonts: _result['TextOutputMode'] = 'UseTargetMachineFonts'; break;
         case SvgSaveOptionsData_TextOutputModeEnum.usePlacedGlyphs: _result['TextOutputMode'] = 'UsePlacedGlyphs'; break;
+        case SvgSaveOptionsData_TextOutputModeEnum.useWebFonts: _result['TextOutputMode'] = 'UseWebFonts'; break;
         default: break;
       }
     }
@@ -370,6 +372,7 @@ enum SvgSaveOptionsData_TextOutputModeEnum
 { 
   useSvgFonts,
   useTargetMachineFonts,
-  usePlacedGlyphs
+  usePlacedGlyphs,
+  useWebFonts
 }
 
